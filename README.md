@@ -49,9 +49,10 @@ configuration resource. The rest of
 threading, `SafeFileWriter` and `SectionMapper`, with ComfiConfDemo as the worked example. Your plugin keeps full
 control: it validates, saves its own files and activates changes, and it keeps working on servers without ComfiConf.
 
-To try an integration, install the ComfiConf bridge from Hangar or Modrinth on a test server and pair it at
-https://app.comficonf.com, as described in [Getting started](https://docs.comficonf.com/getting-started/install-the-bridge)
-on docs.comficonf.com, then open your plugin's settings there.
+Server owners edit your plugin's settings through the ComfiConf bridge plugin, which is not published yet and will
+be available on Modrinth and Hangar. Once it is, install it on a test server and pair it at https://app.comficonf.com,
+as described in [Getting started](https://docs.comficonf.com/getting-started/install-the-bridge) on
+docs.comficonf.com, then open your plugin's settings there.
 
 ## Building
 
